@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio-udita</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+
+  <body class="max-w-screen-lg w-full mx-auto">
+    
+    <div class="first-page">
+      <aside class="text-black h-full w-1/2 bg-indigo-200 left:0 fixed z-1 top:0 flex flex-col gap-4 hidden aside">
+        <a class="mx-auto" href="#home" onclick="scrollHome()" > Home</a>
+        <a class="mx-auto"  onclick="scrollAbout()"> About</a>
+        <a class="mx-auto" href="#skills" onclick="scrollSkills()"> Skills</a>
+        <a class="mx-auto" href="#contact" onclick="scrollContact()"> Contact</a>
+      </aside>
+      <!--navbar-->
+      <navbar
+        class="h-20 max-w-screen-lg w-full bg-indigo-500 navbar  flex flex-row items-center justify-evenly gap-2 fixed top-0  md:justify-around"
+      >
+       <p class="text-xl text-purple-900 font-bold md:text-2xl lg:lg:text-4xl"> Udita Bhaumik</p> 
+       
+        <div class="buttons md:space-x-8 flex flex-row">
+          <a
+            class="nav-button bg-indigo-600 w-fit h-fit px-1 py-1 rounded-md text-md text-white md:text-2xl md:px-3 lg:text-3xl"
+          href="#home">
+            Home
+        </a>
+          <a
+            class="nav-button bg-indigo-600 w-fit h-fit px-1 py-1 rounded-md text-md text-white md:text-2xl md:px-3 lg:text-3xl"
+             href="#about"
+            >
+            About
+        </a>
+          <a
+            class="nav-button bg-indigo-600 w-fit h-fit px-1 py-1 rounded-md text-md text-white md:text-2xl md:px-3 lg:text-3xl"
+            href="#skills">
+            Skills
+      </a>
+          <a
+            class="nav-button bg-indigo-600 w-fit h-fit px-1 py-1 rounded-md text-md text-white md:text-2xl md:px-3 lg:text-3xl"
+          href="#contact">
+            Contact
+    </a>
+          <div  class="mt-2"> <i id="moon-icon" class="fa-solid fa-moon fa-xl cursor-pointer" ></i> </div>
+        <div class="hidden" id="divMenu">  <i class="fa-solid fa-bars cursor-pointer"  id="menu-icon"></i> </div>
+        </div>
+      </navbar>
+      
+      <div id="home" 
+        class="h-3/4 hero flex flex-col items-center gap-y-10 mt-20 md:flex-row md:justify-around lg:flex-row lg:justify-center lg:gap-20">
+        <div class="hero-para ">
+          <p class="text-lg font-bold text-indigo-700 md:text-2xl lg:text-3xl">
+            Hello I am Udita Bhaumik
+          </p>
+          <p class="text-lg font-bold text-indigo-700 md:text-2xl lg:text-3xl">
+            a newbie coder trying my
+          </p>
+          <p class="text-lg font-bold text-indigo-700 md:text-2xl lg:text-3xl">
+            best to make things work
+          </p>
+        </div>
+        <img
+          src="images/download.png"
+          alt=""
+          class="h-full w-full  md:h-1/3 md:w-1/3 md:mt-14 md:mt-20  lg:h-2/5 lg:w-2/5"
+        />
+      </div>
+     </div> 
+     <div class="about-page flex flex-col items-center justify-center gap-10 md:flex-row md:my-20 md:mx-10" id="about" >
+       <div class="text-center">
+          <p class="text-indigo-700 font-bold text-lg mb-6 pb-4 md:text-3xl md:text-center  lg:text-4xl md:mt-0">About me</p>
+          <div class="aboutP"> 
+         <p class=" lg:text-2xl lg:mt-10">I am trying to master and finesse web</p>
+         <p class=" lg:text-2xl">development one step at a time.</p>
+         <p class=" lg:text-2xl">Apart from coding I like to spend</p>
+         <p class=" lg:text-2xl">the rest of the time reading poetry</p>
+         <p class=" lg:text-2xl">and doomscrolling</p>
+         </div>
+       </div>
+       <div class="mx-auto"> 
+        <p class="font-bold text-indigo-700  text-lg text-center md:text-3xl lg:text-4xl"> Experience </p>
+       <div class="w-full h-4/7 py-6 px-4 bg-purple-200 rounded-md flex flex-col items-center justify-center mt-2 lg:px-10 lg:py-12"> 
+      
+         <p class="lg:text-2xl"> Full stack intern  at Capsitech</p>
+         <p class="lg:text-2xl"> Boranada, Jodhpur, Rajasthan</p>
+         <p class="lg:text-2xl"> On-site</p>
+         <p class="lg:text-2xl"> July 2025- Present</p>
+ 
+      </div>
+      </div>
+     </div>
+       <p class="text-indigo-700 font-bold text-lg text-center my-10 md:text-2xl md:gap-4 lg:text-4xl" id="skills">
+         Technologies that I have used
+       </p>
+       <div class="grid grid-cols-2 h-full w-full grid-container space-y-8 lg:grid-cols-3 lg:gap-y-4">
+         <img src="images/Other-html-5-icon.png" class="h-5/7 w-4/7 mx-auto md:size-24" />
+         <img src="images/5968242.png" class="h-5/7 w-4/7 mx-auto md:size-24" />
+         <img
+           src="images/javascript-logo-javascript-icon-transparent-free-png.webp"
+           class="h-4/7 w-4/7 mx-auto md:size-24"
+         />
+         <img src="images/images.png" class="h-5/7 w-4/7 mx-auto md:size-24" />
+         <img src="images/1_TY9uBBO9leUbRtlXmQBiug.png" class="h-5/7 w-4/7 mx-auto md:size-24" />
+         <img
+           src="images/mongodb_original_wordmark_logo_icon_146425.png"
+           class="h-5/7 w-4/7 mx-auto md:size-24"
+         />
+         <img src="images/images (2).png" class="h-5/7 w-4/7 mx-auto md:size-24" />
+       </div>
+     
+      <p class="text-center text-lg font-bold text-indigo-700 border-md mb-5 md:text-3xl"> Projects </p>
+      <div class="projects flex flex-col gap-6 md:flex-row">
+        <div class="bg-purple-200 w-fit h-fit rounded-lg px-4 py-6">
+          <img src="images/Screenshot (49).png" alt="" class="w-fit h-fit "/>
+          <p class="text-center"> A static page of a grocery app</p>
+        </div>
+         <div class="bg-purple-200 w-fit h-fit rounded-lg px-4 py-3 ">
+          <img src="images/Screenshot (50).png" alt="" class="w-fit h-fit "/>
+          <p class="text-center"> A simple Netflix frontend using html,css and js</p>
+        </div>
+         <div class="bg-purple-200 w-fit h-fit rounded-lg px-4 py-6 ">
+          <img src="images/Screenshot (51).png" alt="" class="w-fit h-fit"/>
+          <p class="text-center"> A Notes App using MERN stack</p>
+        </div>
+     </div>
+     <!--contact-->
+     <div id="contact"
+       class=" flex flex-col items-center justify-center font-bold"
+     >
+   
+       <p class="text-lg md:text-2xl mt-4 lg:text-3xl text-indigo-700 ">Let's get in touch</p>
+       <p class="text-lg  font-bold md:text-2xl lg:text-3xl text-indigo-700 ">Contact me</p>
+      <form class="h-fit w-fit px-6 py-10 border border-4 rounded-md border-violet-200 my-6" type="submit" id="form">
+        <div class="flex flex-col gap-4 md:flex-row"> 
+       <label class="formLabel"> Name </label>
+       <input placeholder="Enter Name " type="text" class="border rounded-md placeholder"/>
+       <label class="formLabel"> Phone No.</label>
+        <input placeholder="Enter Number" type="text" class="border rounded-md placeholder"/>
+        </div>
+        <div class="mt-10"> 
+        <label class="formLabel"> E-mail</label>
+        <input placeholder="Enter email here" type="email" class="border rounded-md w-full mt-2 placeholder"/>
+        </div>
+        <div class="mt-10"> 
+        <label class="formLabel"> Message</label>
+        <input placeholder="Send Message" type="text" class="border rounded-md h-24 w-full mt-2 placeholder"/>
+        </div>
+        <submit class="bg-indigo-700 h-fit w-full px-4 py-2 block mt-10 text-white rounded-md cursor-pointer text-center hover:bg-violet-800 md:mt-10" type="submit" onclick="handleClick()">Send message</submit>
+     </form>
+       <div class="w-full h-fit py-6 px-2 flex flex-row bg-purple-200 links gap-4 text-sm items-center justify-around ">
+         <div class="flex flex-row w-fit h-fit px-2 py-1 bg-violet-500 items-center justify-center rounded-md gap-2 md:px-4 md:text-xl lg:py-0 xl:py-0 xl:px-0 ">
+           <img
+             src="images/Octicons-mark-github.svg"
+             class="h-1/7 w-1/7 rounded-md"
+           />
+           <a href="https://github.com/ubhaumik-dev"> Github </a>
+         </div>
+         <div class="flex flex-row w-fit h-fit px-2 py-1 bg-violet-500 items-center justify-center rounded-md gap-2 md:px-4 md:text-xl">
+           <img src="images/hd-vector-flat-linkedin-in-round-icon-png-701751695046390m4phkuuiqm.png" class="h-1/7 w-1/7 rounded-md" />
+           <a
+             href="https://www.linkedin.com/in/udita-bhaumik/"
+           >
+             Linkedin
+           </a>
+         </div>
+         <div class="flex flex-row w-fit h-fit px-2 py-1 bg-violet-500 items-center justify-center rounded-md gap-1 text-xs md:px-4 md:text-xl">
+           <img
+             src="images/istockphoto-1494579261-612x612.jpg"
+             class="h-1/7 w-1/7 rounded-md"
+           />
+           <a>7003507841</a>
+         </div>
+       </div>
+     </div>
+    
+    <script src="script.js"></script>
+  </body>
+</html>

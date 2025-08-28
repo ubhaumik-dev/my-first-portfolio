@@ -1,0 +1,45 @@
+  @layer base {
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        scroll-behavior: smooth;
+      }
+    }
+
+.hero-para{
+    margin-top: 10%;
+}
+
+
+
+.links img{
+    margin-top: 5%;
+}
+  input[type="text"]::placeholder {
+            
+            /* Firefox, Chrome, Opera */
+            padding-left: 10px;
+}
+ input[type="email"]::placeholder {
+            
+            /* Firefox, Chrome, Opera */
+            padding-left: 10px;
+}
+.dark-mode{
+    background-color: #14214a;
+}
+.white-text{
+    color: white;
+}
+@media only screen and (max-width: 767px) {
+    #divMenu {
+        display: block;
+        margin-left: 80%;
+        margin-top: 20%;
+    }
+    
+    .nav-button{
+        display: none;
+    }
+}
