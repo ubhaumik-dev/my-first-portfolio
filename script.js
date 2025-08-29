@@ -10,6 +10,12 @@ const formLabels = document.querySelectorAll('.formLabel')
 const placeholders = document.querySelectorAll('.placeholder')
 const aboutPage = document.querySelector('.about-page');
 const hero = document.querySelector('.hero');
+const homeBtn = document.querySelector('#homeBtn');
+const aboutBtn = document.querySelector('#aboutBtn');
+const skillsBtn = document.querySelector('#skillsBtn');
+const contactBtn = document.querySelector('#contactBtn');
+
+
 moon.addEventListener('click',()=>{
    
     if(moon.classList.contains('fa-moon'))
@@ -45,8 +51,38 @@ moon.addEventListener('click',()=>{
 })
 function handleClick()
 {
-    alert("Data has been submitted");
-    form.reset();
+   
+    const name = document.getElementById('name');
+    const nameValue = name.value;
+    const phoneNo = document.getElementById('phoneNo');
+    const phoneValue = phoneNo.value;
+    const email = document.getElementById('email');
+    const emailValue = email.value;
+    const message = document.getElementById('message');
+    const messageValue = message.value;
+    
+    if(nameValue=='')
+    {
+        alert('pls fill up your name');
+    }
+    else if(phoneValue=='')
+    {
+        alert('pls provide a phone number');
+    }
+    else if(emailValue=='')
+    {
+        alert('pls fill up your email');
+    }
+    else if(messageValue =='')
+    {
+        alert('pls send a message')
+    }
+    else
+    {
+        alert("Data has been submitted");
+        form.reset();
+    }
+    
 }
 menu.addEventListener('click', function(){
     if(menu.classList.contains('fa-bars'))
@@ -66,8 +102,12 @@ menu.addEventListener('click', function(){
 function scrollHome()
 {
     const home = document.getElementById('home');
-    home.scrollIntoView();
+    //home.scrollIntoView();
+   // homeBtn.classList.add('active')
     //const aside = document.querySelector('.aside');
+    const yOffset = -45
+    const y = home.getBoundingClientRect().top + window.scrollY + yOffset;
+    window.scrollTo({top:y, behavior:'smooth'});
     if(!aside.classList.contains('hidden')){
     aside.classList.add('hidden')
     }
@@ -77,24 +117,15 @@ function scrollHome()
     }
 }
 
+
 function scrollAbout()
 {
     const about = document.getElementById('about');
-    about.scrollIntoView();
+    const yOffset = -80;
+    //about.scrollIntoView();
     //const aside = document.querySelector('.aside');
-    if(!aside.classList.contains('hidden')){
-    aside.classList.add('hidden')
-    }
-    if(menu.classList.contains('fa-xmark')){
-    menu.classList.remove('fa-xmark')
-    menu.classList.add('fa-bars')
-    }
-}
-function scrollAbout()
-{
-    const about = document.getElementById('about');
-    about.scrollIntoView();
-    //const aside = document.querySelector('.aside');
+    const y = about.getBoundingClientRect().top + window.scrollY + yOffset;
+    window.scrollTo({top: y, behavior:'smooth'});
     if(!aside.classList.contains('hidden')){
     aside.classList.add('hidden')
     }
@@ -106,8 +137,11 @@ function scrollAbout()
 function scrollSkills()
 {
     const skills = document.getElementById('skills');
-    skills.scrollIntoView();
+    //skills.scrollIntoView();
     //const aside = document.querySelector('.aside');
+    const yOffset = -80;
+    const y = skills.getBoundingClientRect().top + window.scrollY + yOffset;
+    window.scrollTo({top:y, behavior:'smooth'});
     if(!aside.classList.contains('hidden')){
     aside.classList.add('hidden')
     }
@@ -120,8 +154,11 @@ function scrollSkills()
 function scrollContact()
 {
     const contact = document.getElementById('contact');
-    contact.scrollIntoView();
+    //contact.scrollIntoView();
     //const aside = document.querySelector('.aside');
+    const yOffset= -60;
+    const y = contact.getBoundingClientRect().top + window.scrollY + yOffset;
+    window.scrollTo({top:y, behavior:'smooth'});
     if(!aside.classList.contains('hidden')){
     aside.classList.add('hidden')
     }

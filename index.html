@@ -15,12 +15,7 @@
   <body class="max-w-screen-lg w-full mx-auto">
     
     <div class="first-page">
-      <aside class="text-black h-full w-1/2 bg-indigo-200 left:0 fixed z-1 top:0 flex flex-col gap-4 hidden aside">
-        <a class="mx-auto" href="#home" onclick="scrollHome()" > Home</a>
-        <a class="mx-auto"  onclick="scrollAbout()"> About</a>
-        <a class="mx-auto" href="#skills" onclick="scrollSkills()"> Skills</a>
-        <a class="mx-auto" href="#contact" onclick="scrollContact()"> Contact</a>
-      </aside>
+     
       <!--navbar-->
       <navbar
         class="h-20 max-w-screen-lg w-full bg-indigo-500 navbar  flex flex-row items-center justify-evenly gap-2 fixed top-0  md:justify-around"
@@ -30,30 +25,35 @@
         <div class="buttons md:space-x-8 flex flex-row">
           <a
             class="nav-button bg-indigo-600 w-fit h-fit px-1 py-1 rounded-md text-md text-white md:text-2xl md:px-3 lg:text-3xl"
-          href="#home">
+           id="homeBtn" onclick="scrollHome()">
             Home
         </a>
           <a
             class="nav-button bg-indigo-600 w-fit h-fit px-1 py-1 rounded-md text-md text-white md:text-2xl md:px-3 lg:text-3xl"
-             href="#about"
+              id="aboutBtn" onclick="scrollAbout()"
             >
             About
         </a>
           <a
             class="nav-button bg-indigo-600 w-fit h-fit px-1 py-1 rounded-md text-md text-white md:text-2xl md:px-3 lg:text-3xl"
-            href="#skills">
+             id="skillsBtn" onclick="scrollSkills()">
             Skills
       </a>
           <a
             class="nav-button bg-indigo-600 w-fit h-fit px-1 py-1 rounded-md text-md text-white md:text-2xl md:px-3 lg:text-3xl"
-          href="#contact">
+          id="contactBtn" onclick="scrollContact()">
             Contact
     </a>
           <div  class="mt-2"> <i id="moon-icon" class="fa-solid fa-moon fa-xl cursor-pointer" ></i> </div>
         <div class="hidden" id="divMenu">  <i class="fa-solid fa-bars cursor-pointer"  id="menu-icon"></i> </div>
         </div>
       </navbar>
-      
+       <aside class="text-black h-full w-1/2 bg-indigo-200 left:0 fixed z-5 top:0 flex flex-col gap-4 hidden mt-0 aside">
+        <a class="mx-auto"  onclick="scrollHome()" > Home</a>
+        <a class="mx-auto"  onclick="scrollAbout()"> About</a>
+        <a class="mx-auto"  onclick="scrollSkills()"> Skills</a>
+        <a class="mx-auto"  onclick="scrollContact()"> Contact</a>
+      </aside>
       <div id="home" 
         class="h-3/4 hero flex flex-col items-center gap-y-10 mt-20 md:flex-row md:justify-around lg:flex-row lg:justify-center lg:gap-20">
         <div class="hero-para ">
@@ -122,7 +122,7 @@
           <img src="images/Screenshot (49).png" alt="" class="w-fit h-fit "/>
           <p class="text-center"> A static page of a grocery app</p>
         </div>
-         <div class="bg-purple-200 w-fit h-fit rounded-lg px-4 py-3 ">
+         <div class="bg-purple-200 w-fit h-fit rounded-lg px-4 py-3 md:py-6 lg:py-3 ">
           <img src="images/Screenshot (50).png" alt="" class="w-fit h-fit "/>
           <p class="text-center"> A simple Netflix frontend using html,css and js</p>
         </div>
@@ -140,18 +140,18 @@
        <p class="text-lg  font-bold md:text-2xl lg:text-3xl text-indigo-700 ">Contact me</p>
       <form class="h-fit w-fit px-6 py-10 border border-4 rounded-md border-violet-200 my-6" type="submit" id="form">
         <div class="flex flex-col gap-4 md:flex-row"> 
-       <label class="formLabel"> Name </label>
-       <input placeholder="Enter Name " type="text" class="border rounded-md placeholder"/>
+       <label class="formLabel" > Name </label>
+       <input placeholder="Enter Name " type="text" class="border rounded-md placeholder" id="name" />
        <label class="formLabel"> Phone No.</label>
-        <input placeholder="Enter Number" type="text" class="border rounded-md placeholder"/>
+        <input placeholder="Enter Number" type="text" class="border rounded-md placeholder" id="phoneNo" />
         </div>
         <div class="mt-10"> 
         <label class="formLabel"> E-mail</label>
-        <input placeholder="Enter email here" type="email" class="border rounded-md w-full mt-2 placeholder"/>
+        <input placeholder="Enter email here" type="email" class="border rounded-md w-full mt-2 placeholder" id="email" />
         </div>
         <div class="mt-10"> 
         <label class="formLabel"> Message</label>
-        <input placeholder="Send Message" type="text" class="border rounded-md h-24 w-full mt-2 placeholder"/>
+        <input placeholder="Send Message" type="text" class="border rounded-md h-24 w-full mt-2 placeholder" id="message" />
         </div>
         <submit class="bg-indigo-700 h-fit w-full px-4 py-2 block mt-10 text-white rounded-md cursor-pointer text-center hover:bg-violet-800 md:mt-10" type="submit" onclick="handleClick()">Send message</submit>
      </form>
